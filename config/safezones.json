@@ -1,0 +1,43 @@
+{
+  "_note": "Approximate UI safe zones for overlay drawings, expressed as fractions of width/height. Source of truth for wording and diagrams: repo article public/articles/safe-zones/index.html (and README section 'Social Video Safe Zones'). Margins are deliberately conservative; always tell the user to confirm with the real in-app preview before publishing.",
+  "source": "public/articles/safe-zones/index.html",
+  "platforms": {
+    "instagram_reels": {
+      "label": "Instagram Reels",
+      "top": 0.10,
+      "right": 0.16,
+      "bottom": 0.28,
+      "left": 0.04,
+      "notes": "Right action rail (like/comment/share), bottom description + audio metadata, top account/progress UI."
+    },
+    "instagram_story": {
+      "label": "Instagram Story",
+      "top": 0.12,
+      "right": 0.05,
+      "bottom": 0.22,
+      "left": 0.05,
+      "notes": "Top account name + progress bars, bottom reply/link/CTA controls."
+    },
+    "youtube_shorts": {
+      "label": "YouTube Shorts",
+      "top": 0.10,
+      "right": 0.14,
+      "bottom": 0.22,
+      "left": 0.05,
+      "notes": "Right action rail, bottom title/channel/description, top title area."
+    },
+    "youtube_thumb": {
+      "label": "YouTube thumbnail (16:9)",
+      "top": 0.05,
+      "right": 0.05,
+      "bottom": 0.05,
+      "left": 0.05,
+      "notes": "Keep text/logos inside a 5% margin; verify legibility at the 120-180px mobile preview (repo rule)."
+    },
+    "instagram_grid_cover": {
+      "label": "Instagram profile-grid cover crop (1:1 center)",
+      "crop": "center-square",
+      "notes": "Profile grid shows a square center crop of the Reel cover; keep face/title near the middle."
+    }
+  }
+}
